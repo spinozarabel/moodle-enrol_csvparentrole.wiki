@@ -1,0 +1,2 @@
+This plugin is designed to work as a Moodle enrol plugin. Its function is to synchronize relative user role assignments as specified in an external (that is, outside of Moodle) CSV file, to that in Moodle.
+ 
