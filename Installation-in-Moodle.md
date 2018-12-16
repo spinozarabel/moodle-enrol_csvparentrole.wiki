@@ -8,4 +8,6 @@ In the following example, we will assume that the Moodle doc root is /var/www/ht
 
 ## git clone method
 1. cd enrol (You should now be in: /var/www/html/example.com/moodle/enrol)
-2. sudo git clone 
+2. sudo git clone https://github.com/spinozarabel/moodle-enrol_csvparentrole.git csvparentrole
+Now from your Moodle web page go to site admin-->notifications to discover and install the plugin.
+
