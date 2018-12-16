@@ -2,6 +2,6 @@
 # [[Pre-requisites to use]]
 # [[Installation in Moodle]]
 # [[Usage]]
-# [[Miscellaneous]]
+# [[CSV file format]]
 
 
