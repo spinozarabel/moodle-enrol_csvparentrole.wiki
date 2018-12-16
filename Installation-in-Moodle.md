@@ -1,0 +1,1 @@
+The installation of this plugin into Moodle is standard.
