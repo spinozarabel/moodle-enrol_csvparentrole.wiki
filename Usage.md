@@ -14,5 +14,13 @@ If your php executable is not in the path then you will have to specify the full
 `/usr/bin/php sync.php -v`
 
 ### CRON method
+Enter a cron entry for user www-data by issuing the following command:
 
+`sudo -u www-data crontab -e`
+
+Sample cron entry:
+
+`# 5 minutes past 4am`
+
+`5 4 * * * /usr/bin/php /var/www/moodle/enrol/csvparentrole/cli/sync.php`
 
