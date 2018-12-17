@@ -4,5 +4,5 @@
 ## [[CSV file format]]
 ## [[plugin Settings]]
 ## [[Usage]]
-
+## [[Algorithm]]
 
