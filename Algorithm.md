@@ -1,0 +1,1 @@
+lib.php is where the most of the action happens. The function that does the assigning and unassigning of these roles is 
